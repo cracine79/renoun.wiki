@@ -35,7 +35,7 @@
 
 + index on `item_name`
 + `belongs_to :seller, class_name: "User"`
-+ `has_many: watchers, class_name`
++ `has_many :watchers, class_name: "User"`
 
 ## `watches`
 
