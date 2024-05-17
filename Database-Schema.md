@@ -14,6 +14,7 @@
 + index on `session_token, unique: true`
 + `has_many :watches`
 + `has_many :reviews`
++ `has_many :instruments_for_sale`
 
 
 ## `instruments`
