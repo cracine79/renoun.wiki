@@ -35,7 +35,7 @@
 
 + index on `item_name`
 + `belongs_to :seller, class_name: "User"`
-+ `has_many: watchers`
++ `has_many: watchers, class_name`
 
 ## `watches`
 
@@ -52,7 +52,22 @@
 + `belongs_to :watcher, class_name: "User"`
 + `belongs_to :instrument`
 
+
 ## `reviews`
 
+| Column Name   | Data Type | Details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | bigint    | not null, primary key          |
+| `body`        | text      | not null                       |
+| `reviewer_id` | integer   | not null, indexed, foreign key |
+| `seller_id`   | integer   | not null, indexed, foreign key |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
 
++ `reviewer_id` references `users`
++  index on `reviewer_id`
++ `seller_id` references `users`
++ index on `seller_id`
++ `belongs_to :reviewer, class_name :User`
++ `belongs_to :seller, class_name :User`
 
