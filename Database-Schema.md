@@ -44,8 +44,8 @@
 | `id`            | bigint    | not null, primary key          |
 | `watcher_id`    | integer   | not null, indexed, foreign key |
 | `instrument_id` | integer   | not null, indexed, foreign key |
-| created_at      | datetime  | not null                       |
-| updated_at      | datetime  | not null                       |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
 
 + `watcher_id` references `users`
 + index on `watcher_id`
@@ -61,8 +61,8 @@
 | `body`        | text      | not null                       |
 | `reviewer_id` | integer   | not null, indexed, foreign key |
 | `seller_id`   | integer   | not null, indexed, foreign key |
-| created_at    | datetime  | not null                       |
-| updated_at    | datetime  | not null                       |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
 
 + `reviewer_id` references `users`
 +  index on `reviewer_id`
