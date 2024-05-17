@@ -2,10 +2,13 @@
 
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
-| `id`            | integer   | not null, primary key     |
+| `id`            | bigint   | not null, primary key     |
 | `username`      | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                    |
+| `updated_at`      | datetime  | not null                    |
+
 
 + index on `username, unique: true`
 + index on `session_token, unique: true`
@@ -13,11 +16,11 @@
 + `has_many :reviews`
 
 
-## instruments
+## `instruments`
 
 | Column Name   | Data Type   | Details                              |
 |---------------|-------------|--------------------------------------|
-| `id`          | integer     | not null, primary key                |
+| `id`          | bigint      | not null, primary key                |
 | `item_name`   | string      | not null, indexed                    |
 | `condition`   | string      | not null, inclusion in options array |
 | `price`       | integer     | not null                             |
@@ -26,8 +29,30 @@
 | `model`       | string      |                                      |
 | `seller_id`   | integer     | not null, indexed, foreign key       |
 | `category`    | string      | not null                             |
-| `list_time`   | datetime    | not null                             |
+| `created_at`      | datetime  | not null                             |
+| `updated_at`      | datetime  | not null                             |
+
 
 + index on `item_name`
-+ `belongs_to :seller`
++ `belongs_to :seller, class_name: "User"`
 + `has_many: watchers`
+
+## `watches`
+
+| Column Name     | Data Type | Details                        |
+|-----------------|-----------|--------------------------------|
+| `id`            | bigint    | not null, primary key          |
+| `watcher_id`    | integer   | not null, indexed, foreign key |
+| `instrument_id` | integer   | not null, indexed, foreign key |
+| created_at      | datetime  | not null                       |
+| updated_at      | datetime  | not null                       |
+
++ `watcher_id` references `users`
++ index on `watcher_id`
++ `belongs_to :watcher, class_name: "User"`
++ `belongs_to :instrument`
+
+## `reviews`
+
+
+
