@@ -4,4 +4,4 @@ Welcome to the Renoun wiki!
 
 + [Feature List](https://github.com/cracine79/renoun/wiki/Feature-List)
 + [MVP List](https://github.com/cracine79/renoun/wiki/Database-Schema)
-+ [Sample State])https://github.com/cracine79/renoun/wiki/Sample-State)
++ [Sample State](https://github.com/cracine79/renoun/wiki/Sample-State)
