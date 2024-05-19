@@ -15,6 +15,7 @@
 + `has_many :watches`
 + `has_many :reviews`
 + `has_many :instruments_for_sale`
++ `has_one :cart`
 
 
 ## `instruments`
@@ -36,6 +37,7 @@
 
 + index on `item_name`
 + `belongs_to :seller, class_name: "User"`
++ `belongs_to :cart`
 + `has_many :watchers, class_name: "User"`
 
 
@@ -48,7 +50,7 @@
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
-+ `has_one :buyer, class+name: "User"`
++ `belongs_to :buyer, class+name: "User"`
 + `has_many :instruments` 
 
 ## `watches`
