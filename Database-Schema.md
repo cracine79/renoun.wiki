@@ -6,6 +6,7 @@
 | `username`      | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
+| `star_rating`.    | integer   | | 
 | `created_at`      | datetime  | not null                    |
 | `updated_at`      | datetime  | not null                    |
 
@@ -77,6 +78,7 @@
 | `body`        | text      | not null                       |
 | `reviewer_id` | integer   | not null, indexed, foreign key |
 | `seller_id`   | integer   | not null, indexed, foreign key |
+| `stars` | integer | not null |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
