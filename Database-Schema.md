@@ -46,7 +46,7 @@
 |-----------------|-----------|--------------------------------|
 | `id`            | bigint    | not null, primary key          |
 | `buyer_id`      | bigint    | not null, indexed, foreign key |
-| `instrument_id` | bigint    | not null, indexed, foreign key |
+| `instruments`.  | array     | not null |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
