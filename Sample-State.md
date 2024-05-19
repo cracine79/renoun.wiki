@@ -1,0 +1,105 @@
+```
+{
+    users: {
+        1: {
+            id: 1,
+            username: "joe_perry",
+            password_digest: "aghal15ab97ualjb3298GASJLJG9"
+        }
+
+        2: {
+            id: 2,
+            username: "dave_grohl",
+            password_digest: "sldjgha;289abn2309ut213anv93"
+        }
+
+         2: {
+            id: 3,
+            username: "paul",
+            password_digest: "sldjgha;afaa323315555"
+        }
+    }
+
+
+    instruments: {
+        1: {
+            id: 1,
+            item_name: "blue_stratocaster",
+            condition: "fair",
+            price: 500,
+            description: "Well used 2000 MIM stratocaster. Middle pickup has been replaced by reverse wound GFS pickup",
+            brand: "Fender",
+            model: "Stratocaster",
+            seller_id: 1,
+            category: "guitar",
+        }
+
+
+         2: {
+            id: 2,
+            item_name: "classic_les_paul",
+            condition: "excellent",
+            price: 1800,
+            description: "1984 Les Paul, all original parts, small chip at back as seen in pictures",
+            brand: "Gibson",
+            model: "Les Paul",
+            seller_id: 3,
+            category: "guitar"
+        }
+
+    }
+
+
+    cart: {
+        1: {
+            id: 1,
+            buyer_id: 2,
+            instruments: [1, 2]
+        }
+    
+        2: {
+            id: 2,
+            buyer_id: 3,
+            instruments: [2]
+        }
+    }
+
+
+    watches: {
+        1: {
+            id: 1,
+            watcher_id: 2,
+            instrument_id: 1
+        }
+
+        2: {
+            id: 2,
+            watcher_id: 3,
+            instrument_id: 1
+        }
+    }
+    
+    reviews: {
+        1: {
+            id: 1,
+            seller_id: 2,
+            reviewer_id: 3,
+            body: "Seller was prompt and delivered instrument on time and as described.  Was even in tune, perfectly intonated, and strings are new D'Addarios 10s!"
+        }
+
+
+        2: {
+            id: 2,
+            seller_id: 1,
+            reviewer_id: 2,
+            body: "Guitar sounds great.  Case reeks of cigarettes and whiskey.  I would have paid extra if I'd known that ahead of time."
+        }
+    }
+
+
+
+
+
+
+}
+```
