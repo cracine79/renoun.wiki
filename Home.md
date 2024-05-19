@@ -4,4 +4,4 @@ Welcome to the Renoun wiki!
 
 
 + [MVP List](https://github.com/cracine79/renoun/wiki/Feature-List)
-+ [Feature List](https://github.com/cracine79/renoun/wiki/schema)
++ [Feature List](https://github.com/cracine79/renoun/wiki/Feature-List)
