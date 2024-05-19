@@ -38,6 +38,19 @@
 + `belongs_to :seller, class_name: "User"`
 + `has_many :watchers, class_name: "User"`
 
+
+## `cart`
+| Column Name     | Data Type | Details                        |
+|-----------------|-----------|--------------------------------|
+| `id`            | bigint    | not null, primary key          |
+| `buyer_id`      | bigint    | not null, indexed, foreign key |
+| `instrument_id` | bigint    | not null, indexed, foreign key |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
+
++ `has_one :buyer, class+name: "User"`
++ `has_many :instruments` 
+
 ## `watches`
 
 | Column Name     | Data Type | Details                        |
