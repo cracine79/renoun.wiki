@@ -15,7 +15,7 @@
 + index on `session_token, unique: true`
 + `has_many :watches`
 + `has_many :reviews`
-+ `has_many :instruments_for_sale`
++ `has_many :instruments_for_sale class_name: "Instrument"`
 + `has_one :cart`
 
 
