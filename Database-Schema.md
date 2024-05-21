@@ -105,8 +105,8 @@
 
 + `reviewer_id` references `users`
 +  index on `reviewer_id`
-+ `seller_id` references `users`
-+ index on `seller_id`
++ `instrument_id` references `instruments`
++ index on `instrument_id`
 + `belongs_to :reviewer, class_name :User`
 + `belongs_to :instrument
 
