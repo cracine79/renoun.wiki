@@ -80,7 +80,7 @@
     }
     
 
-    reviews: {
+    seller_reviews: {
         1: {
             id: 1,
             seller_id: 2,
@@ -99,4 +99,20 @@
 
 
 }
+
+
+instrument_reviews: {
+        1: {
+            id: 1,
+            instrument_id: 1,
+            reviewer_id: 3,
+            body: "This thing rocks hard.  If you don't want to rock hard, definitely don't buy it"
+        }
+
+        1: {
+            id: 2,
+            instrument_id: 2,
+            reviewer_id: 1,
+            body: "I'd sell my children to be able to have one of these!"
+        }
 ```
