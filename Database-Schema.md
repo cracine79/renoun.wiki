@@ -70,7 +70,7 @@
 + `belongs_to :instrument`
 
 
-## `reviews`
+## `seller_reviews`
 
 | Column Name   | Data Type | Details                        |
 |---------------|-----------|--------------------------------|
@@ -88,4 +88,25 @@
 + index on `seller_id`
 + `belongs_to :reviewer, class_name :User`
 + `belongs_to :seller, class_name :User`
+
+
+
+## `instrument_reviews`
+
+| Column Name   | Data Type | Details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | bigint    | not null, primary key          |
+| `body`        | text      | not null                       |
+| `reviewer_id` | integer   | not null, indexed, foreign key |
+| `instrument_id`   | integer   | not null, indexed, foreign key |
+| `stars` | integer | not null |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
+
++ `reviewer_id` references `users`
++  index on `reviewer_id`
++ `seller_id` references `users`
++ index on `seller_id`
++ `belongs_to :reviewer, class_name :User`
++ `belongs_to :instrument
 
