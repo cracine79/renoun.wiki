@@ -18,9 +18,11 @@ Renoun, a Reverb clone, is an ecommerce site that specializes in the buying and 
 + Users can check out
 
 ## 5. Reviews (6/1, 2 days)
-+ Users can leave reviews for sellers
-+ Users can update reviews
-+ Users can delete reviews
++ Users can leave reviews for sellers for products which they have purchased
++ Users can leave reviews for products.  Users to not have to have purchased the product to leave a review.
++ Users can update reviews (seller & product)
++ Users can delete reviews (seller & product)
+
 
 ## 6. Watchlist (6/2, 1 day)
 + Users can add items to their watch list
