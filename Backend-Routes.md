@@ -17,12 +17,12 @@
 
 `instruments`
 + `GET /api/instruments` - return relevant instruments (filtered by `data`/`params`)
-+ `GET /api/instrument/:id` - return relevant instrument and related information
-+ `POST /api/instrument` - create a new instrument listing (bonus MVP)
-+ `PATCH /api/instrument/:id` - edit an instrument listing
-+ `DELETE /api/instrument/:id` - remove an instrument listing
++ `GET /api/instruments/:id` - return relevant instrument and related information
++ `POST /api/instruments` - create a new instrument listing (bonus MVP)
++ `PATCH /api/instruments/:id` - edit an instrument listing
++ `DELETE /api/instruments/:id` - remove an instrument listing
 
-`follows`
-+ `POST /api/follows` - follow an instrument listing
-+ `DELETE /api/follows/:id` - unfollow an instrument listing
+`watches`
++ `POST /api/watches` - follow an instrument listing
++ `DELETE /api/watches/:id` - unfollow an instrument listing
 
