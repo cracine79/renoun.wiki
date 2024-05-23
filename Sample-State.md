@@ -3,19 +3,19 @@
     users: {
         1: {
             id: 1,
-            username: "joeperry",
+            email: "joeperry@aerosmith.com",
             passwordDigest: "aghal15ab97ualjb3298GASJLJG9"
         },
 
         2: {
             id: 2,
-            username: "davegrohl",
+            username: "davegrohl@foonirv.com",
             passwordDigest: "sldjgha;289abn2309ut213anv93"
         },
 
          2: {
             id: 3,
-            username: "paul",
+            username: "paul@youknow.com",
             passwordDigest: "sldjgha;afaa323315555"
         },
     },
