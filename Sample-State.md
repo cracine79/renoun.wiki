@@ -4,13 +4,13 @@
         1: {
             id: 1,
             username: "joe_perry",
-            password_digest: "aghal15ab97ualjb3298GASJLJG9"
+            passwordDigest: "aghal15ab97ualjb3298GASJLJG9"
         },
 
         2: {
             id: 2,
             username: "dave_grohl",
-            password_digest: "sldjgha;289abn2309ut213anv93"
+            passwordDigest: "sldjgha;289abn2309ut213anv93"
         },
 
          2: {
