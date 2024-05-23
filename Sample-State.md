@@ -24,7 +24,7 @@
     instruments: {
         1: {
             id: 1,
-            itemName: "blue stratocaster",
+            itemName: "blue_stratocaster",
             condition: "fair",
             price: 500,
             description: "Well used 2000 MIM stratocaster. Middle pickup has been replaced by reverse wound GFS pickup",
@@ -37,7 +37,7 @@
 
          2: {
             id: 2,
-            itemName: "classic les paul",
+            itemName: "classic_les_paul",
             condition: "excellent",
             price: 1800,
             description: "1984 Les Paul, all original parts, small chip at back as seen in pictures",
