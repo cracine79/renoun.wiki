@@ -3,13 +3,13 @@
     users: {
         1: {
             id: 1,
-            username: "joe_perry",
+            username: "joeperry",
             passwordDigest: "aghal15ab97ualjb3298GASJLJG9"
         },
 
         2: {
             id: 2,
-            username: "dave_grohl",
+            username: "davegrohl",
             passwordDigest: "sldjgha;289abn2309ut213anv93"
         },
 
@@ -24,7 +24,7 @@
     instruments: {
         1: {
             id: 1,
-            itemName: "blue_stratocaster",
+            itemName: "blue stratocaster",
             condition: "fair",
             price: 500,
             description: "Well used 2000 MIM stratocaster. Middle pickup has been replaced by reverse wound GFS pickup",
@@ -37,7 +37,7 @@
 
          2: {
             id: 2,
-            itemName: "classic_les_paul",
+            itemName: "classic les paul",
             condition: "excellent",
             price: 1800,
             description: "1984 Les Paul, all original parts, small chip at back as seen in pictures",
