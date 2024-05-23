@@ -60,7 +60,7 @@
     
         2: {
             id: 2,
-            buyer_id: 3,
+            buyerId: 3,
             instrumentsId: 2,
             count: 1
         }
@@ -70,14 +70,14 @@
     watches: {
         1: {
             id: 1,
-            watcher_id: 2,
-            instrument_id: 1
+            watcherId: 2,
+            instrumentId: 1
         }
 
         2: {
             id: 2,
-            watcher_id: 3,
-            instrument_id: 1
+            watcherId: 3,
+            instrumentId: 1
         }
     }
     
