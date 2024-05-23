@@ -7,7 +7,7 @@
 ## API Endpoints
 
 `users`
-+ `GET /api/user/:id` - to display information about individual sellers
++ `GET /api/users/:id` - to display information about individual sellers
 + `POST /api/users` - sign up
 
 `session`
