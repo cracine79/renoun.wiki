@@ -108,5 +108,5 @@
 + `instrument_id` references `instruments`
 + index on `instrument_id`
 + `belongs_to :reviewer, class_name :User`
-+ `belongs_to :instrument
++ `belongs_to :instrument`
 
