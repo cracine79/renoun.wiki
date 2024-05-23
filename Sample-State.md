@@ -24,43 +24,45 @@
     instruments: {
         1: {
             id: 1,
-            item_name: "blue_stratocaster",
+            itemName: "blue_stratocaster",
             condition: "fair",
             price: 500,
             description: "Well used 2000 MIM stratocaster. Middle pickup has been replaced by reverse wound GFS pickup",
             brand: "Fender",
             model: "Stratocaster",
-            seller_id: 1,
+            sellerId: 1,
             category: "guitar",
         }
 
 
          2: {
             id: 2,
-            item_name: "classic_les_paul",
+            itemName: "classic_les_paul",
             condition: "excellent",
             price: 1800,
             description: "1984 Les Paul, all original parts, small chip at back as seen in pictures",
             brand: "Gibson",
             model: "Les Paul",
-            seller_id: 3,
+            sellerId: 3,
             category: "guitar"
         }
 
     }
 
 
-    cart: {
+    cartItems: {
         1: {
             id: 1,
-            buyer_id: 2,
-            instruments: [1, 2]
+            buyerId: 2,
+            instrumentId: 1,
+            count: 1
         }
     
         2: {
             id: 2,
             buyer_id: 3,
-            instruments: [2]
+            instrumentsId: 2,
+            count: 1
         }
     }
 
@@ -80,7 +82,7 @@
     }
     
 
-    seller_reviews: {
+    sellerReviews: {
         1: {
             id: 1,
             seller_id: 2,
@@ -101,7 +103,7 @@
 }
 
 
-instrument_reviews: {
+instrumentReviews: {
         1: {
             id: 1,
             instrument_id: 1,
