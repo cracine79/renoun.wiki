@@ -9,13 +9,13 @@
 
         2: {
             id: 2,
-            username: "davegrohl@foonirv.com",
+            email: "davegrohl@foonirv.com",
             passwordDigest: "sldjgha;289abn2309ut213anv93"
         },
 
          2: {
             id: 3,
-            username: "paul@youknow.com",
+            email: "paul@youknow.com",
             passwordDigest: "sldjgha;afaa323315555"
         },
     },
