@@ -85,16 +85,16 @@
     sellerReviews: {
         1: {
             id: 1,
-            seller_id: 2,
-            reviewer_id: 3,
+            sellerId: 2,
+            reviewerId: 3,
             body: "Seller was prompt and delivered instrument on time and as described.  Was even in tune, perfectly intonated, and strings are new D'Addarios 10s!"
         }
 
 
         2: {
             id: 2,
-            seller_id: 1,
-            reviewer_id: 2,
+            sellerId: 1,
+            reviewerId: 2,
             body: "Guitar sounds great.  Case reeks of cigarettes and whiskey.  I would have paid extra if I'd known that ahead of time."
         }
     }
@@ -106,15 +106,15 @@
 instrumentReviews: {
         1: {
             id: 1,
-            instrument_id: 1,
-            reviewer_id: 3,
+            instrumentId: 1,
+            reviewerId: 3,
             body: "This thing rocks hard.  If you don't want to rock hard, definitely don't buy it"
         }
 
         1: {
             id: 2,
-            instrument_id: 2,
-            reviewer_id: 1,
+            instrumentId: 2,
+            reviewerId: 1,
             body: "I'd sell my children to be able to have one of these!"
         }
 ```
