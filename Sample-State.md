@@ -31,8 +31,8 @@
             brand: "Fender",
             model: "Stratocaster",
             sellerId: 1,
-            category: "guitar",
-        }
+            category: "guitar"
+        },
 
 
          2: {
@@ -56,7 +56,7 @@
             buyerId: 2,
             instrumentId: 1,
             count: 1
-        }
+        },
     
         2: {
             id: 2,
@@ -72,7 +72,7 @@
             id: 1,
             watcherId: 2,
             instrumentId: 1
-        }
+        },
 
         2: {
             id: 2,
@@ -88,7 +88,7 @@
             sellerId: 2,
             reviewerId: 3,
             body: "Seller was prompt and delivered instrument on time and as described.  Was even in tune, perfectly intonated, and strings are new D'Addarios 10s!"
-        }
+        },
 
 
         2: {
@@ -109,7 +109,7 @@ instrumentReviews: {
             instrumentId: 1,
             reviewerId: 3,
             body: "This thing rocks hard.  If you don't want to rock hard, definitely don't buy it"
-        }
+        },
 
         1: {
             id: 2,
