@@ -16,7 +16,7 @@
          2: {
             id: 3,
             username: "paul",
-            password_digest: "sldjgha;afaa323315555"
+            passwordDigest: "sldjgha;afaa323315555"
         },
     },
 
