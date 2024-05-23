@@ -6,7 +6,7 @@
 | `username`      | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
-| `star_rating`    | integer   | | 
+| `star_rating`    | float   | | 
 | `created_at`      | datetime  | not null                    |
 | `updated_at`      | datetime  | not null                    |
 
@@ -26,7 +26,7 @@
 | `id`          | bigint      | not null, primary key                |
 | `item_name`   | string      | not null, indexed                    |
 | `condition`   | string      | not null, inclusion in options array |
-| `price`       | integer     | not null                             |
+| `price`       | float     | not null                             |
 | `description` | text        | not null                             |
 | `brand`       | string      | not null                             |
 | `model`       | string      |                                      |
