@@ -3,7 +3,9 @@
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | `id`            | bigint   | not null, primary key     |
-| `username`      | string    | not null, indexed, unique |
+| `email`      | string    | not null, indexed, unique |
+| `first_name`| string| |
+| `last_name`| string| |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `star_rating`    | float   | | 
@@ -11,7 +13,7 @@
 | `updated_at`      | datetime  | not null                    |
 
 
-+ index on `username, unique: true`
++ index on `email, unique: true`
 + index on `session_token, unique: true`
 + `has_many :watches`
 + `has_many :reviews`
